@@ -22,3 +22,29 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+# =========================
+# Django
+# =========================
+__pycache__/
+*.py[cod]
+*.sqlite3
+media/
+staticfiles/
+
+# =========================
+# Environment variables
+# =========================
+.env
+.env.*
+
+# =========================
+# Docker
+# =========================
+postgres_data/
+
+# =========================
+# Virtual environments
+# =========================
+venv/
+env/
+
